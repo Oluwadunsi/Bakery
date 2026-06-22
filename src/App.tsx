@@ -35,10 +35,10 @@ function App() {
                 <p className="text-[11px] uppercase tracking-[0.08em] text-gray-500 mb-3 border border-[#DF2050]/30 bg-[#DF2050]/0 px-3 py-1 rounded-full w-max">
                   Etablerat sedan 1948
                 </p>
-                <h1 className="font-['Lora'] sm:max-w-[610px] text-[20px] sm:text-[72px] font-bold text-[#DF2050FF] text-900 leading-[0.8] mb-4">
+                <h1 className="font-['Lora'] sm:max-w-[610px] text-[20px] sm:text-[72px] mt-4 mb-3 font-bold text-[#DF2050FF] text-900 leading-[0.8]">
                   Färskt bröd och nybakade bakverk i hjärtat av Karlskrona
                 </h1>
-                <p className="text-[14px] text-gray-600 leading-relaxed mb-7">
+                <p className="text-[12px] sm:text-[14px] text-gray-600 leading-relaxed mb-7">
                   Traditionellt hantverk, noggrant utvalda råvaror och nybakat varje dag. Välkommen in i doften av nystekt.
                 </p>
                 <div className="flex flex-wrap gap-3">
