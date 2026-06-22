@@ -1,0 +1,84 @@
+[
+    
+    {
+        "id": 1,
+        "name": "Chocolate Cake",
+        "description": "A rich and moist chocolate cake topped with creamy chocolate frosting.",
+        "ingredients": ["flour", "sugar", "cocoa powder", "eggs", "butter", "milk"],
+        "price": 15.99,
+        "image": "https://example.com/images/chocolate-cake.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Blueberry Muffin",
+        "description": "A soft and fluffy muffin filled with fresh blueberries.",
+        "ingredients": ["flour", "sugar", "blueberries", "eggs", "butter", "milk"],
+        "price": 3.49,
+        "image": "https://example.com/images/blueberry-muffin.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Croissant",
+        "description": "A flaky and buttery croissant, perfect for breakfast.",
+        "ingredients": ["flour", "butter", "sugar", "yeast", "milk"],
+        "price": 2.99,
+        "image": "https://example.com/images/croissant.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Cinnamon Roll",
+        "description": "A sweet and gooey cinnamon roll topped with cream cheese icing.",
+        "ingredients": ["flour", "sugar", "cinnamon", "eggs", "butter", "milk"],
+        "price": 4.49,
+        "image": "https://example.com/images/cinnamon-roll.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Lemon Tart",
+        "description": "A tangy and refreshing lemon tart with a buttery crust.",
+        "ingredients": ["flour", "sugar", "lemon juice", "eggs", "butter"],
+        "price": 6.99,
+        "image": "https://example.com/images/lemon-tart.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Banana Bread",
+        "description": "A moist and flavorful banana bread, perfect for breakfast or a snack.",
+        "ingredients": ["flour", "sugar", "bananas", "eggs", "butter", "milk"],
+        "price": 5.99,
+        "image": "https://example.com/images/banana-bread.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Apple Pie",
+        "description": "A classic apple pie with a flaky crust and sweet apple filling.",
+        "ingredients": ["flour", "sugar", "apples", "cinnamon", "eggs", "butter"],
+        "price": 12.99,
+        "image": "https://example.com/images/apple-pie.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Carrot Cake",
+        "description": "A moist and spiced carrot cake topped with cream cheese frosting.",
+        "ingredients": ["flour", "sugar", "carrots", "cinnamon", "eggs", "butter"],
+        "price": 14.99,
+        "image": "https://example.com/images/carrot-cake.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Strawberry Shortcake",
+        "description": "A light and fluffy shortcake topped with fresh strawberries and whipped cream.",
+        "ingredients": ["flour", "sugar", "strawberries", "eggs", "butter", "milk"],
+        "price": 7.99,
+        "image": "https://example.com/images/strawberry-shortcake.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Pecan Pie",
+        "description": "A sweet and nutty pecan pie with a buttery crust.",
+        "ingredients": ["flour", "sugar", "pecans", "eggs", "butter"],
+        "price": 13.99,
+        "image": "https://example.com/images/pecan-pie.jpg"
+    }
+    
+]
