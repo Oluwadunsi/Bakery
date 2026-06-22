@@ -19,7 +19,7 @@ function App() {
     <>
       <main>
         <section
-          className="relative min-h-screen bg-cover bg-center flex flex-col"
+          className="relative min-h-screen w-screen bg-cover bg-center flex flex-col"
           style={{ backgroundImage: `url(${breadBg})` }}
         >
           {/* image overlay*/}
@@ -27,10 +27,10 @@ function App() {
          
           <Header />
 
-          <div className="relative z-10 flex-1 flex items-center px-[8%] pb-16">
-              <section className="bg-white/65 backdrop-blur-[14px] rounded-[32px] border border-white/40 shadow-[0px_8px_32px_rgba(0,0,0,0.12)] p-8 max-w-[480px] w-full">
+          <div className="relative z-10 flex-1 flex items-center px-4 sm:px-[8%] pb-16">
+              <section className="bg-white/65 backdrop-blur-[14px] rounded-[32px] border border-white/40 shadow-[0px_8px_32px_rgba(0,0,0,0.12)] p-5 sm:p-8 max-w-[480px] w-full">
                 <p className="text-[11px] uppercase tracking-[0.08em] text-gray-500 mb-3">Etablerat sedan 1948</p>
-                <h1 className="font-['Lora'] text-[26px] font-bold text-gray-900 leading-[1.3] mb-4">
+                <h1 className="font-['Lora'] text-[20px] sm:text-[26px] font-bold text-gray-900 leading-[1.3] mb-4">
                   Färskt bröd och nybakade bakverk i hjärtat av Karlskrona
                 </h1>
                 <p className="text-[14px] text-gray-600 leading-relaxed mb-7">
@@ -59,7 +59,7 @@ function App() {
             <p className="font-['Inter'] text-[18px] text-[#565D6DFF] w-[661px] text-center">Varje dag fyller vi våra korgar med allt från rustika surdegsbröd till de finaste bakverken. Allt bakat med kärlek på lokala råvaror.</p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-4 gap-10 m-4 px-[8%]">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-10 m-4 px-4 sm:px-[8%]">
             {visibleProducts.map((product) => (
               <SortimentCard key={product.id} product={product} />
             ))}
