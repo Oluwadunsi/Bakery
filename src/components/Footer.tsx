@@ -3,13 +3,13 @@ import { MapPin, Phone, Mail } from 'lucide-react'
 export default function Footer() {
   return (
     <footer className="bg-[#DF2050] text-white w-screen">
-      <div className="grid grid-cols-3 gap-8 px-[8%] py-10">
+      <div className="grid grid-cols-1 text-center justify-center sm:grid-cols-3 gap-8 px-[8%] py-10">
 
         {/* Kontakt */}
         <div>
           <h3 className="font-bold text-[15px] mb-4">Kontakt</h3>
           <ul className="space-y-2 text-[13px]">
-            <li className="flex items-center gap-2">
+            <li className="flex items-centergap-2">
               <MapPin size={14} /> Stortorget 1, Karlskrona
             </li>
             <li className="flex items-center gap-2">
@@ -37,12 +37,12 @@ export default function Footer() {
         {/* Följ Oss */}
         <div>
           <h3 className="font-bold text-[15px] mb-4">Följ Oss</h3>
-          <div className="flex gap-4 text-[24px]">
+          <div className="flex gap-4 text-[24px] text-center justify-center ">
             <a href="https://instagram.com" target="_blank" rel="noreferrer" className="hover:opacity-80">
-              <img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram" className="w-6 h-6" />
+              <img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram" className="sm:w-6 sm:h-6 w-5 h-5" />
             </a>
             <a href="https://facebook.com/systrarnalindqvist" target="_blank" rel="noreferrer" className="hover:opacity-80">
-              <img src="https://cdn.simpleicons.org/facebook/white" alt="Facebook" className="w-6 h-6" />
+              <img src="https://cdn.simpleicons.org/facebook/white" alt="Facebook" className="sm:w-6 sm:h-6 w-5 h-5" />
             </a>
           </div>
         </div>

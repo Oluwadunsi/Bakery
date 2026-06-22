@@ -1,0 +1,73 @@
+import { useState } from 'react'
+import type { SeasonalProduct } from '../data/types.ts'
+import placeholder from '../assets/placeholder.svg'
+import { ChevronLeft, ChevronRight, CircleCheck } from 'lucide-react'
+
+export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) {
+  const [current, setCurrent] = useState(0)
+
+  const prev = () => setCurrent((i) => (i === 0 ? items.length - 1 : i - 1))
+  const next = () => setCurrent((i) => (i === items.length - 1 ? 0 : i + 1))
+
+  const item = items[current]
+
+  return (
+    <section id="seasonal" className="py-16 px-4 bg-[#FAFAFBFF] sm:px-[8%]">
+      <h2 id="seasonal" className="font-['Lora'] italic  text-[28px] sm:text-[36px] font-bold text-[#DF2050] text-900 mb-8">
+        Säsongens Favoriter
+      </h2>
+
+      <div className="flex flex-col sm:flex-row">
+        {/* Image */}
+        <div className="w-full overflow-hidden rounded-[24px] sm:w-[280px] shrink-0 relative border border-gray-100 shadow-[0px_0px_2px_rgba(23,26,31,0.08),0px_8.5px_13.75px_rgba(23,26,31,0.22)]">
+          <img
+            src={item.image || placeholder}
+            alt={item.name}
+            className="w-full h-[220px] sm:h-full object-cover"
+          />
+          <span className="absolute top-2 left-3 bg-[#F5A623] text-white text-[10px] font-semibold px-3 py-1 rounded-full">
+            {item.badge}
+          </span>
+        </div>
+
+        {/* Content */}
+        <div className="flex flex-col justify-center p-6 sm:p-10 gap-4 flex-1">
+          <h3 className="font-['Lora'] text-[22px] sm:text-[26px] font-bold text-[#DF2050] leading-snug">
+            {item.name}
+          </h3>
+          <p className="text-[13px] text-gray-500 leading-relaxed">
+            {item.description}
+          </p>
+
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            {item.perks.map((perk) => (
+              <li key={perk} className="flex items-center gap-1.5 text-[12px] text-gray-500">
+                <CircleCheck size={13} className="text-[#DF2050] shrink-0" />
+                {perk}
+              </li>
+            ))}
+          </ul>
+
+          <div className="flex items-center gap-4 mt-2">
+            <button className="bg-[#DF2050] text-white text-[13px] font-medium px-6 py-2.5 rounded-full hover:bg-[#C41E48] transition-colors duration-200">
+              Beställ nu
+            </button>
+
+            {/* Arrows + counter — only show if more than one item */}
+            {items.length > 1 && (
+              <div className="flex items-center gap-2 ml-auto">
+                <span className="text-[12px] text-gray-400">{current + 1} / {items.length}</span>
+                <button onClick={prev} className="w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center hover:border-[#DF2050] hover:text-[#DF2050] transition-colors">
+                  <ChevronLeft size={15} />
+                </button>
+                <button onClick={next} className="w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center hover:border-[#DF2050] hover:text-[#DF2050] transition-colors">
+                  <ChevronRight size={15} />
+                </button>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
