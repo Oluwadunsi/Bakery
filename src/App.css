@@ -11,3 +11,8 @@ html, body {
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
 }
+
+:root {
+  --brand-red: #951C23;
+  --brand-red-hover: #7A161C;
+}

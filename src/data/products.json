@@ -1,84 +1,92 @@
 [
-    
-    {
-        "id": 1,
-        "name": "Chocolate Cake",
-        "description": "A rich and moist chocolate cake topped with creamy chocolate frosting.",
-        "ingredients": ["flour", "sugar", "cocoa powder", "eggs", "butter", "milk"],
-        "price": 15.99,
-        "image": "https://example.com/images/chocolate-cake.jpg"
-    },
-    {
-        "id": 2,
-        "name": "Blueberry Muffin",
-        "description": "A soft and fluffy muffin filled with fresh blueberries.",
-        "ingredients": ["flour", "sugar", "blueberries", "eggs", "butter", "milk"],
-        "price": 3.49,
-        "image": "https://example.com/images/blueberry-muffin.jpg"
-    },
-    {
-        "id": 3,
-        "name": "Croissant",
-        "description": "A flaky and buttery croissant, perfect for breakfast.",
-        "ingredients": ["flour", "butter", "sugar", "yeast", "milk"],
-        "price": 2.99,
-        "image": "https://example.com/images/croissant.jpg"
-    },
-    {
-        "id": 4,
-        "name": "Cinnamon Roll",
-        "description": "A sweet and gooey cinnamon roll topped with cream cheese icing.",
-        "ingredients": ["flour", "sugar", "cinnamon", "eggs", "butter", "milk"],
-        "price": 4.49,
-        "image": "https://example.com/images/cinnamon-roll.jpg"
-    },
-    {
-        "id": 5,
-        "name": "Lemon Tart",
-        "description": "A tangy and refreshing lemon tart with a buttery crust.",
-        "ingredients": ["flour", "sugar", "lemon juice", "eggs", "butter"],
-        "price": 6.99,
-        "image": "https://example.com/images/lemon-tart.jpg"
-    },
-    {
-        "id": 6,
-        "name": "Banana Bread",
-        "description": "A moist and flavorful banana bread, perfect for breakfast or a snack.",
-        "ingredients": ["flour", "sugar", "bananas", "eggs", "butter", "milk"],
-        "price": 5.99,
-        "image": "https://example.com/images/banana-bread.jpg"
-    },
-    {
-        "id": 7,
-        "name": "Apple Pie",
-        "description": "A classic apple pie with a flaky crust and sweet apple filling.",
-        "ingredients": ["flour", "sugar", "apples", "cinnamon", "eggs", "butter"],
-        "price": 12.99,
-        "image": "https://example.com/images/apple-pie.jpg"
-    },
-    {
-        "id": 8,
-        "name": "Carrot Cake",
-        "description": "A moist and spiced carrot cake topped with cream cheese frosting.",
-        "ingredients": ["flour", "sugar", "carrots", "cinnamon", "eggs", "butter"],
-        "price": 14.99,
-        "image": "https://example.com/images/carrot-cake.jpg"
-    },
-    {
-        "id": 9,
-        "name": "Strawberry Shortcake",
-        "description": "A light and fluffy shortcake topped with fresh strawberries and whipped cream.",
-        "ingredients": ["flour", "sugar", "strawberries", "eggs", "butter", "milk"],
-        "price": 7.99,
-        "image": "https://example.com/images/strawberry-shortcake.jpg"
-    },
-    {
-        "id": 10,
-        "name": "Pecan Pie",
-        "description": "A sweet and nutty pecan pie with a buttery crust.",
-        "ingredients": ["flour", "sugar", "pecans", "eggs", "butter"],
-        "price": 13.99,
-        "image": "https://example.com/images/pecan-pie.jpg"
-    }
-    
+  {
+    "id": 1,
+    "name": "Chokladtårta",
+    "description": "En rik och saftig chokladtårta toppad med krämig chokladglasyr. Bakad med noggrant utvalda ingredienser för en fyllig smak och en mjuk konsistens som uppskattas av både stora och små.",
+    "ingredients": ["mjöl", "socker", "kakaopulver", "ägg", "smör", "mjölk"],
+    "price": 15.99,
+    "image": "https://example.com/images/chocolate-cake.jpg",
+    "allergens": ["Gluten", "Mjölk"]
+  },
+  {
+    "id": 2,
+    "name": "Blåbärsmuffins",
+    "description": "En mjuk och fluffig muffins fylld med färska blåbär. Varje muffins bakas dagligen och passar perfekt till morgonkaffet eller som ett sött mellanmål under dagen.",
+    "ingredients": ["mjöl", "socker", "blåbär", "ägg", "smör", "mjölk"],
+    "price": 3.49,
+    "image": "https://example.com/images/blueberry-muffin.jpg",
+    "allergens": ["Gluten", "Mjölk"]
+  },
+  {
+    "id": 3,
+    "name": "Croissant",
+    "description": "En frasig och smörig croissant med gyllene yta och många tunna lager. Perfekt till frukost tillsammans med kaffe, ost eller marmelad.",
+    "ingredients": ["mjöl", "smör", "socker", "jäst", "mjölk"],
+    "price": 2.99,
+    "image": "https://example.com/images/croissant.jpg",
+    "allergens": ["Gluten", "Mjölk"]
+  },
+  {
+    "id": 4,
+    "name": "Kanelbulle",
+    "description": "En klassisk svensk kanelbulle fylld med aromatisk kanel och smör. Varsamt bakad för att ge en mjuk och saftig bulle med härligt gyllenbrun yta.",
+    "ingredients": ["mjöl", "socker", "kanel", "ägg", "smör", "mjölk"],
+    "price": 4.49,
+    "image": "https://example.com/images/cinnamon-roll.jpg",
+    "allergens": ["Gluten", "Mjölk"]
+  },
+  {
+    "id": 5,
+    "name": "Citrontarte",
+    "description": "En syrlig och uppfriskande citrontarte med smörig pajbotten och len citronfyllning. En perfekt balans mellan sötma och friskhet.",
+    "ingredients": ["mjöl", "socker", "citronsaft", "ägg", "smör"],
+    "price": 6.99,
+    "image": "https://example.com/images/lemon-tart.jpg",
+    "allergens": ["Gluten", "Mjölk"]
+  },
+  {
+    "id": 6,
+    "name": "Bananbröd",
+    "description": "Ett saftigt och smakrikt bananbröd bakat med mogna bananer för naturlig sötma. Passar lika bra till frukost som till eftermiddagskaffet.",
+    "ingredients": ["mjöl", "socker", "bananer", "ägg", "smör", "mjölk"],
+    "price": 5.99,
+    "image": "https://example.com/images/banana-bread.jpg",
+    "allergens": ["Gluten", "Mjölk"]
+  },
+  {
+    "id": 7,
+    "name": "Äppelpaj",
+    "description": "En klassisk äppelpaj fylld med söta äpplen och en hint av kanel. Serveras med fördel tillsammans med vaniljsås eller lättvispad grädde.",
+    "ingredients": ["mjöl", "socker", "äpplen", "kanel", "ägg", "smör"],
+    "price": 12.99,
+    "image": "https://example.com/images/apple-pie.jpg",
+    "allergens": ["Gluten", "Mjölk"]
+  },
+  {
+    "id": 8,
+    "name": "Morotskaka",
+    "description": "En saftig och kryddig morotskaka toppad med len färskostglasyr. Bakad enligt traditionellt recept med smak av kanel och färska morötter.",
+    "ingredients": ["mjöl", "socker", "morötter", "kanel", "ägg", "smör"],
+    "price": 14.99,
+    "image": "https://example.com/images/carrot-cake.jpg",
+    "allergens": ["Gluten", "Mjölk"]
+  },
+  {
+    "id": 9,
+    "name": "Jordgubbstårta",
+    "description": "En lätt och luftig jordgubbstårta toppad med färska jordgubbar och vispad grädde. En älskad klassiker som passar perfekt till sommarens alla tillfällen.",
+    "ingredients": ["mjöl", "socker", "jordgubbar", "ägg", "smör", "mjölk"],
+    "price": 7.99,
+    "image": "https://example.com/images/strawberry-shortcake.jpg",
+    "allergens": ["Gluten", "Mjölk"]
+  },
+  {
+    "id": 10,
+    "name": "Pekannötspaj",
+    "description": "En söt och nötig pekannötspaj med smörig pajbotten och rik fyllning av karamelliserade pekannötter. Ett utmärkt val för dig som uppskattar fylliga smaker.",
+    "ingredients": ["mjöl", "socker", "pekannötter", "ägg", "smör"],
+    "price": 13.99,
+    "image": "https://example.com/images/pecan-pie.jpg",
+    "allergens": ["Gluten", "Nötter"]
+  }
 ]

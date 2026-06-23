@@ -6,11 +6,11 @@ export default function History() {
 
       {/* Left */}
       <div className="flex flex-col gap-5 flex-1">
-        <span className="self-start text-[11px] uppercase tracking-[0.08em] text-[#DF2050] border border-[#DF2050]/30 bg-[#DF2050]/5 px-3 py-1 rounded-full">
+        <span className="self-start text-[11px] uppercase tracking-[0.08em] text-[var(--brand-red)] border border-[var(--brand-red)]/30 bg-[var(--brand-red)]/5 px-3 py-1 rounded-full">
           Vår Historia
         </span>
 
-        <h2 className="font-['Lora'] text-[32px] sm:text-[40px] font-bold text-[#DF2050] leading-[1.2]">
+        <h2 className="font-['Lora'] text-[32px] sm:text-[40px] font-bold text-[var(--brand-red)] leading-[1.2]">
           Traditionellt bageri med rötterna i hantverket
         </h2>
 
@@ -18,11 +18,11 @@ export default function History() {
           Systrarna Lindqvist startades som ett litet familjebageri på hörnet av Stortorget. Idag, tre generationer senare, bakar vi fortfarande efter samma grundprinciper: tid, tålamod och de bästa råvarorna vi kan hitta i Blekinge.
         </p>
 
-        <blockquote className="border-l-2 border-[#DF2050] pl-5">
+        <blockquote className="border-l-2 border-[var(--brand-red)] pl-5">
           <p className="font-['Lora'] text-[15px] italic text-gray-600 leading-relaxed mb-2">
             "Brödet är själen i varje måltid. Därför låter vi våra surdegar jäsa i minst 24 timmar för att utveckla maximal smak och karaktär."
           </p>
-          <cite className="text-[12px] font-semibold text-[#DF2050] not-italic">
+          <cite className="text-[12px] font-semibold text-[var(--brand-red)] not-italic">
             — Anna & Maria Lindqvist
           </cite>
         </blockquote>

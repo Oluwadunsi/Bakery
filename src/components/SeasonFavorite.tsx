@@ -13,7 +13,7 @@ export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) 
 
   return (
     <section id="seasonal" className="py-16 px-4 bg-[#FAFAFBFF] sm:px-[8%]">
-      <h2 id="seasonal" className="font-['Lora'] italic  text-[28px] sm:text-[36px] font-bold text-[#DF2050] text-900 mb-8">
+      <h2 id="seasonal" className="font-['Lora'] italic  text-[28px] sm:text-[36px] font-bold text-[var(--brand-red)] text-900 mb-8">
         Säsongens Favoriter
       </h2>
 
@@ -32,7 +32,7 @@ export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) 
 
         {/* Content */}
         <div className="flex flex-col justify-center p-6 sm:p-10 gap-4 flex-1">
-          <h3 className="font-['Lora'] text-[22px] sm:text-[26px] font-bold text-[#DF2050] leading-snug">
+          <h3 className="font-['Lora'] text-[22px] sm:text-[26px] font-bold text-[var(--brand-red)] leading-snug">
             {item.name}
           </h3>
           <p className="text-[13px] text-gray-500 leading-relaxed">
@@ -42,14 +42,14 @@ export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) 
           <ul className="flex flex-wrap gap-x-5 gap-y-2">
             {item.perks.map((perk) => (
               <li key={perk} className="flex items-center gap-1.5 text-[12px] text-gray-500">
-                <CircleCheck size={13} className="text-[#DF2050] shrink-0" />
+                <CircleCheck size={13} className="text-[var(--brand-red)] shrink-0" />
                 {perk}
               </li>
             ))}
           </ul>
 
           <div className="flex items-center gap-4 mt-2">
-            <button className="bg-[#DF2050] text-white text-[13px] font-medium px-6 py-2.5 rounded-full hover:bg-[#C41E48] transition-colors duration-200">
+            <button className="bg-[var(--brand-red)] text-white text-[13px] font-medium px-6 py-2.5 rounded-full hover:bg-[var(--brand-red-hover)] transition-colors duration-200">
               Beställ nu
             </button>
 
@@ -57,10 +57,10 @@ export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) 
             {items.length > 1 && (
               <div className="flex items-center gap-2 ml-auto">
                 <span className="text-[12px] text-gray-400">{current + 1} / {items.length}</span>
-                <button onClick={prev} className="w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center hover:border-[#DF2050] hover:text-[#DF2050] transition-colors">
+                <button onClick={prev} className="w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center hover:border-[var(--brand-red-hover)] hover:text-[var(--brand-red)] transition-colors">
                   <ChevronLeft size={15} />
                 </button>
-                <button onClick={next} className="w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center hover:border-[#DF2050] hover:text-[#DF2050] transition-colors">
+                <button onClick={next} className="w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center hover:border-[var(--brand-red-hover)] hover:text-[var(--brand-red)] transition-colors">
                   <ChevronRight size={15} />
                 </button>
               </div>

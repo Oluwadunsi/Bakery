@@ -2,7 +2,7 @@ import { MapPin, Phone, Mail } from 'lucide-react'
 
 export default function Footer() {
   return (
-    <footer className="bg-[#DF2050] text-white w-screen">
+    <footer className="bg-[var(--brand-red)] text-white w-screen">
       <div className="grid grid-cols-1 text-center justify-center sm:grid-cols-3 gap-8 px-[8%] py-10">
 
         {/* Kontakt */}

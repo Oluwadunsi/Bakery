@@ -5,6 +5,7 @@ export type Product = {
   ingredients: string[]
   price: number
   image: string
+  allergens: string[]
 }
 
 export type SeasonalProduct = {
