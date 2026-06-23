@@ -10,7 +10,7 @@ import breadBg from "./assets/artisan_bread_bg.jpg";
 import History from './components/History.tsx';
 import { Wheat, MoveRight } from 'lucide-react';
 import SortimentInformationModal from './components/SortimentInformationModal.tsx';
-
+import ScheduleCard from './components/ScheduleCard.tsx';
 
 
 const LIMIT = 4;
@@ -32,7 +32,7 @@ function App() {
          
           <Header />
 
-          <div className="relative z-10 mt-42 flex-1 flex items-center px-4 sm:px-[8%] pb-16">
+          <div className="relative z-10 mt-50 flex-1 flex flex-col sm:flex-row gap-10 items-center px-4 sm:px-[8%] pb-10 sm:pb-20">
               <section className="bg-white/65 backdrop-blur-[14px] rounded-[32px] border border-white/40 shadow-[0px_8px_32px_rgba(0,0,0,0.12)] p-5 sm:p-8 max-w-[768px] w-full">
                 <p className="text-[11px] uppercase tracking-[0.08em] text-gray-500 mb-3 border border-[var(--brand-red)]/30 bg-[var(--brand-red)]/0 px-3 py-1 rounded-full w-max">
                   Etablerat sedan 1948
@@ -52,6 +52,8 @@ function App() {
                   </button>
                 </div>
               </section>
+
+              <ScheduleCard />
             </div>
 
           {/* gradient overlay for image at the bottom */}
