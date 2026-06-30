@@ -1,0 +1,20 @@
+<svg width="420" height="260" viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="0.9" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- loaf outline -->
+    <path d="M60 170C60 105 115 55 210 55C305 55 360 105 360 170C360 195 340 210 310 210H110C80 210 60 195 60 170Z" />
+
+    <!-- bottom crust -->
+    <path d="M95 205C125 220 295 220 325 205" />
+
+    <!-- scoring cuts -->
+    <path d="M135 140C155 110 185 95 215 94" />
+    <path d="M200 145C220 112 255 98 285 100" />
+    <path d="M265 150C285 125 310 115 335 118" />
+
+    <!-- small flour dots -->
+    <circle cx="120" cy="170" r="3" fill="currentColor" stroke="none" />
+    <circle cx="165" cy="185" r="3" fill="currentColor" stroke="none" />
+    <circle cx="240" cy="175" r="3" fill="currentColor" stroke="none" />
+    <circle cx="300" cy="188" r="3" fill="currentColor" stroke="none" />
+  </g>
+</svg>

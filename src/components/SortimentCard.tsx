@@ -5,11 +5,11 @@ import {ChevronRight }  from 'lucide-react';
 
 export default function SortimentCard({ product, onSelect }: { product: Product, onSelect: (id: number) => void }) {
   return (
-    <div className="flex flex-col gap-0 bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-[0_4px_20px_rgba(0,0,0,0.08)] transition-shadow duration-300">
+    <div id="sortiment" className="flex flex-col gap-0 bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-[0_4px_20px_rgba(0,0,0,0.08)] transition-shadow duration-300">
       <img
-        src={placeholder}
+        src={product.image || placeholder}
         alt={product.name}
-        className="w-full h-[160px] object-cover shrink-0"
+        className="w-full h-[170px] object-cover shrink-0"
       />
       <div className="flex flex-col justify-between p-4 flex-1">
         <div>
@@ -21,13 +21,13 @@ export default function SortimentCard({ product, onSelect }: { product: Product,
               {product.price} kr
             </p>
           </div>
-          <p className="text-[14px] text-[#565D6DFF] text-500 leading-snug">
+          <p className="text-[13px] text-[#565D6DFF] text-500 leading-snug line-clamp-3">
             {product.description.length > 80
-              ? `${product.description.slice(0, 80)}`
+              ? `${product.description.slice(0, 90)}...`
               : product.description}
           </p>
         </div>
-        <button onClick={() => onSelect(product.id)} className="mt-4 text-[var(--brand-red)] text-[13px] font-medium transition-colors duration-200 hover:cursor-pointer">
+        <button onClick={() => onSelect(product.id)} className="mt-3 text-[var(--brand-red)] text-[13px] font-medium transition-colors duration-200 hover:cursor-pointer">
           Läs Mer <ChevronRight className="w-4 h-4 inline-block ml-1 text-[var(--brand-red)] " /> 
         </button>
       </div>

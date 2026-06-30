@@ -1,15 +1,34 @@
 import { MapPin, Phone, Mail } from 'lucide-react'
+import  bread from "../assets/pattern/bread.svg";
+import  wheat from "../assets/pattern/wheat.svg";
 
 export default function Footer() {
   return (
-    <footer className="bg-[var(--brand-red)] text-white w-screen">
-      <div className="grid grid-cols-1 text-center justify-center sm:grid-cols-3 gap-8 px-[8%] py-10">
+    <footer className="relative overflow-hidden bg-[var(--brand-red)] text-white w-screen">
+
+      {/* Wheat imprint (top-left) */}
+      <img
+        src={wheat}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-8 -top-6 w-44 h-44 opacity-[0.05] invert rotate-[-15deg]"
+      />
+
+      {/* Bread imprint (bottom-right) */}
+      <img
+        src={bread}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-4 -bottom-4 w-52 h-52 opacity-[0.05] invert rotate-[8deg]"
+      />
+
+      <div className="relative grid grid-cols-1 text-center justify-center sm:grid-cols-3 gap-8 px-[8%] py-10">
 
         {/* Kontakt */}
         <div>
           <h3 className="font-bold text-[15px] mb-4">Kontakt</h3>
           <ul className="space-y-2 text-[13px]">
-            <li className="flex items-centergap-2">
+            <li className="flex items-center gap-2">
               <MapPin size={14} /> Stortorget 1, Karlskrona
             </li>
             <li className="flex items-center gap-2">

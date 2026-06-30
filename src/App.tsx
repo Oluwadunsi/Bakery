@@ -3,9 +3,9 @@ import {useState} from 'react';
 import Header from './components/Header.tsx';
 import Footer from './components/Footer.tsx';
 import SortimentCard from './components/SortimentCard.tsx';
-import products from './data/products.json';
+import {products} from './data/products';
 import SeasonFavorite from './components/SeasonFavorite.tsx';
-import seasonProducts from './data/seasonProducts.json';
+import {seasonProducts} from './data/seasonProducts.ts';
 import breadBg from "./assets/artisan_bread_bg.jpg";
 import History from './components/History.tsx';
 import { Wheat, MoveRight } from 'lucide-react';
@@ -24,6 +24,7 @@ function App() {
     <>
       <main>
         <section
+        id="start"
           className="relative min-h-screen w-full bg-cover bg-center flex flex-col"
           style={{ backgroundImage: `url(${breadBg})` }}
         >

@@ -18,10 +18,10 @@ export default function Header() {
       {/*Desktop Menu */}
 
       <ul className="hidden sm:flex items-center gap-6 list-none m-0 p-0">
-        <li><a href="#start" className="text-[13px] text-gray-700 no-underline hover:text-[var(--brand-red)]">Start</a></li>
-        <li><a href="#sortiment" className="text-[13px] text-gray-700 no-underline hover:text-[var(--brand-red)]">Sortiment</a></li>
-        <li><a href="#seasonal" className="text-[13px] text-gray-700 no-underline hover:text-[var(--brand-red)]">Säsongens Favoriter</a></li>
-        <li><a href="#history" className="text-[13px] text-gray-700 no-underline hover:text-[var(--brand-red)]">Om Oss</a></li>
+        <li><a href="#start" className="text-[13px] text-gray-700 no-underline hover:text-[var(--brand-red)] transition-colors duration-200">Start</a></li>
+        <li><a href="#sortiment" className="text-[13px] text-gray-700 no-underline hover:text-[var(--brand-red)] transition-colors duration-200">Sortiment</a></li>
+        <li><a href="#seasonal" className="text-[13px] text-gray-700 no-underline hover:text-[var(--brand-red)] transition-colors duration-200">Säsongens Favoriter</a></li>
+        <li><a href="#history" className="text-[13px] text-gray-700 no-underline hover:text-[var(--brand-red)] transition-colors duration-200">Om Oss</a></li>
       </ul>
 
       <div>

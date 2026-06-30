@@ -2,6 +2,8 @@ import { useState } from 'react'
 import type { SeasonalProduct } from '../data/types.ts'
 import placeholder from '../assets/placeholder.svg'
 import { ChevronLeft, ChevronRight, CircleCheck } from 'lucide-react'
+import { AnimatePresence, motion } from "framer-motion";
+
 
 export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) {
   const [current, setCurrent] = useState(0)
@@ -17,9 +19,20 @@ export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) 
         Säsongens Favoriter
       </h2>
 
-      <div className="flex flex-col sm:flex-row">
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={item.name}
+          initial={{ opacity: 0, y: 12, scale: 0.98 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          exit={{ opacity: 0, y: -12, scale: 0.98 }}
+          transition={{
+            duration: 0.4,
+            ease: [0.22, 1, 0.36, 1],
+          }}
+          className="flex flex-col sm:flex-row"
+        >
         {/* Image */}
-        <div className="w-full overflow-hidden rounded-[24px] sm:w-[280px] shrink-0 relative border border-gray-100 shadow-[0px_0px_2px_rgba(23,26,31,0.08),0px_8.5px_13.75px_rgba(23,26,31,0.22)]">
+        <div className="w-full sm:h-[270px] overflow-hidden rounded-[24px] sm:w-[280px] shrink-0 relative border border-gray-100 shadow-[0px_0px_2px_rgba(23,26,31,0.08),0px_8.5px_13.75px_rgba(23,26,31,0.22)]">
           <img
             src={item.image || placeholder}
             alt={item.name}
@@ -67,7 +80,8 @@ export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) 
             )}
           </div>
         </div>
-      </div>
+        </motion.div>
+      </AnimatePresence>
     </section>
   )
 }

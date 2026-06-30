@@ -1,10 +1,9 @@
 import { X } from 'lucide-react'
-import type { Product } from '../data/types.ts'
 import placeholder from '../assets/placeholder.svg'
-import products from '../data/products.json'
+import {products} from '../data/products'
 
 export default function ProductModal({ id, onClose }: { id: number, onClose: () => void }) {
-  const product = products.find((p) => p.id === id) as Product
+  const product = products.find((p) => p.id === id) 
 
   if (!product) return null
 
@@ -24,9 +23,9 @@ export default function ProductModal({ id, onClose }: { id: number, onClose: () 
                 </button>
 
                 <img
-                    src={placeholder}
+                    src={product.image || placeholder}
                     alt={product.name}
-                    className="w-full h-[25vh] sm:h-full object-cover"
+                    className="w-full h-[32vh] sm:h-full object-cover"
                 />
             </div>
 
@@ -35,7 +34,7 @@ export default function ProductModal({ id, onClose }: { id: number, onClose: () 
               <X size={18} />
             </button>
 
-            <div className="flex sm:flex-col sm:gap-1 items-center sm:items-start justify-between">
+            <div className="flex sm:flex-col sm:gap-1 items-center sm:items-start justify-between mt-8">
               <h2 className="font-['Lora'] text-[24px] sn:text-[22px] text-[var(--brand-red)] font-bold leading-relaxed">{product.name}</h2>
               <p className="font-['Lora'] text-[24px] sm:text-[20px] font-semibold sm:text-[#171A1FFF] text-[var(--brand-red)] sm:text-600 leading-relaxed">{product.price} kr</p>
             </div>
@@ -45,7 +44,7 @@ export default function ProductModal({ id, onClose }: { id: number, onClose: () 
                 <p className="text-[13px] text-gray-500 leading-relaxed">{product.description}</p>
             </div>
             
-            <hr className="border-t border-gray-200 my-2" />
+            <hr className="border-t border-gray-200 my-1" />
 
             <div>
               <p className="text-[11px] uppercase tracking-widest text-gray-400 mb-2">Ingredienser</p>
