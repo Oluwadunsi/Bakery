@@ -1,6 +1,8 @@
 import { MapPin, Phone, Mail } from 'lucide-react'
 import  bread from "../assets/pattern/bread.svg";
 import  wheat from "../assets/pattern/wheat.svg";
+import  facebook from "../assets/socialMedia/facebook.svg";
+import  instagram from "../assets/socialMedia/video.svg";
 
 export default function Footer() {
   return (
@@ -11,7 +13,7 @@ export default function Footer() {
         src={wheat}
         alt=""
         aria-hidden="true"
-        className="pointer-events-none absolute -left-8 -top-6 w-44 h-44 opacity-[0.05] invert rotate-[-15deg]"
+        className="absolute -left-8 -top-6 w-34 h-34 opacity-[0.025] invert rotate-[-15deg]"
       />
 
       {/* Bread imprint (bottom-right) */}
@@ -19,7 +21,7 @@ export default function Footer() {
         src={bread}
         alt=""
         aria-hidden="true"
-        className="pointer-events-none absolute -right-4 -bottom-4 w-52 h-52 opacity-[0.05] invert rotate-[8deg]"
+        className="absolute -right-6 -bottom-6 w-52 h-52 opacity-[0.02] invert rotate-[8deg]"
       />
 
       <div className="relative grid grid-cols-1 text-center justify-center sm:grid-cols-3 gap-8 px-[8%] py-10">
@@ -58,10 +60,10 @@ export default function Footer() {
           <h3 className="font-bold text-[15px] mb-4">Följ Oss</h3>
           <div className="flex gap-4 text-[24px] text-center justify-center ">
             <a href="https://instagram.com" target="_blank" rel="noreferrer" className="hover:opacity-80">
-              <img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram" className="sm:w-6 sm:h-6 w-5 h-5" />
+              <img src={instagram} alt="Instagram" className="sm:w-6 sm:h-6 w-5 h-5 opacity-90" />
             </a>
             <a href="https://facebook.com/systrarnalindqvist" target="_blank" rel="noreferrer" className="hover:opacity-80">
-              <img src="https://cdn.simpleicons.org/facebook/white" alt="Facebook" className="sm:w-6 sm:h-6 w-5 h-5" />
+              <img src={facebook} alt="Facebook" className="sm:w-6 sm:h-6 w-5 h-5 opacity-90" />
             </a>
           </div>
         </div>
