@@ -11,7 +11,7 @@ export default function ProductModal({ id, onClose }: { id: number, onClose: () 
     <>
       <div className="fixed inset-0 bg-black/40 backdrop-blur-sm z-40" onClick={onClose} />
 
-      <div className="fixed z-50 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90vw] max-w-[650px] h-[80vh] bg-white rounded-[24px] shadow-[0_20px_60px_rgba(0,0,0,0.15)] overflow-hidden">
+      <div className="fixed z-50 top-[43%] sm:top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90vw] max-w-[650px] h-[80vh] bg-white rounded-[24px] shadow-[0_20px_60px_rgba(0,0,0,0.15)] overflow-hidden">
         <div className="flex flex-col sm:flex-row">
             <div className="relative flex w-full h-[25vh] sm:w-[50%] sm:h-[80vh] shrink-0">
                 {/* X mark visible only on mobile */}
@@ -25,7 +25,7 @@ export default function ProductModal({ id, onClose }: { id: number, onClose: () 
                 <img
                     src={product.image || placeholder}
                     alt={product.name}
-                    className="w-full h-[32vh] sm:h-full object-cover"
+                    className="w-full h-[30vh] sm:h-full object-cover"
                 />
             </div>
 
