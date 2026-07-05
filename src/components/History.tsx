@@ -15,15 +15,15 @@ export default function History() {
         </h2>
 
         <p className="text-[14px] text-gray-500 leading-relaxed">
-          Systrarna Lindqvist startades som ett litet familjebageri på hörnet av Stortorget. Idag, tre generationer senare, bakar vi fortfarande efter samma grundprinciper: tid, tålamod och de bästa råvarorna vi kan hitta i Blekinge.
+          Systrarna Lindqvist Café & Surdegsbageri grundades i Karlskrona den 9 september 1994 av systrarna Lindqvist, som byggde upp verksamheten som ett traditionellt lokalt kafé. År 2007 togs företaget över av Martin och Elenor Persson, vilket startade en stor förvandling mot hållbarhet. Till år 2010 gick de över till att enbart använda ekologiskt mjöl och råvaror, och år 2013 installerade de en traditionell stenugn för att helt ställa om till ett hantverksbageri med fokus på surdeg.
         </p>
 
         <blockquote className="border-l-2 border-[var(--brand-red)] pl-5">
           <p className="font-['Lora'] text-[15px] italic text-gray-600 leading-relaxed mb-2">
-            "Brödet är själen i varje måltid. Därför låter vi våra surdegar jäsa i minst 24 timmar för att utveckla maximal smak och karaktär."
+            "Bröd är vår stora passion och en stenugn känns mer genuint."
           </p>
           <cite className="text-[12px] font-semibold text-[var(--brand-red)] not-italic">
-            — Anna & Maria Lindqvist
+            — Martin Persson and Elenor Fristedt
           </cite>
         </blockquote>
 
