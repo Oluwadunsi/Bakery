@@ -15,8 +15,8 @@ export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) 
 
   return (
     <section id="seasonal" className="py-16 px-4 bg-[#FAFAFBFF] sm:px-[8%]">
-      <h2 id="seasonal" className="font-['Lora'] italic  text-[28px] sm:text-[36px] font-bold text-[var(--brand-red)] text-900 mb-8">
-        Säsongens Favoriter
+      <h2 className="font-['Lora'] italic  text-[28px] sm:text-[36px] font-bold text-[var(--brand-red)] text-900 mb-8">
+        Säsongens favoriter
       </h2>
 
       <AnimatePresence mode="wait">
@@ -36,6 +36,7 @@ export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) 
           <img
             src={item.image || placeholder}
             alt={item.name}
+            loading="lazy"
             className="w-full h-[220px] sm:h-full object-cover"
           />
           <span className="absolute top-2 left-3 bg-[#F5A623] text-white text-[10px] font-semibold px-3 py-1 rounded-full">
@@ -62,18 +63,18 @@ export default function SeasonFavorite({ items }: { items: SeasonalProduct[] }) 
           </ul>
 
           <div className="flex items-center gap-4 mt-2">
-            <button className="bg-[var(--brand-red)] text-white text-[13px] font-medium px-6 py-2.5 rounded-full hover:bg-[var(--brand-red-hover)] transition-colors duration-200">
+{/*             <button className="bg-[var(--brand-red)] text-white text-[13px] font-medium px-6 py-2.5 rounded-full hover:bg-[var(--brand-red-hover)] transition-colors duration-200">
               Beställ nu
-            </button>
+            </button> */}
 
             {/* Arrows + counter — only show if more than one item */}
             {items.length > 1 && (
               <div className="flex items-center gap-2 ml-auto">
                 <span className="text-[12px] text-gray-400">{current + 1} / {items.length}</span>
-                <button onClick={prev} className="w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center hover:border-[var(--brand-red-hover)] hover:text-[var(--brand-red)] transition-colors">
+                <button aria-label="Föregående säsongsprodukt" onClick={prev} className="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center hover:border-[var(--brand-red-hover)] hover:text-[var(--brand-red)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--brand-red)]">
                   <ChevronLeft size={15} />
                 </button>
-                <button onClick={next} className="w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center hover:border-[var(--brand-red-hover)] hover:text-[var(--brand-red)] transition-colors">
+                <button aria-label="Nästa säsongsprodukt" onClick={next} className="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center hover:border-[var(--brand-red-hover)] hover:text-[var(--brand-red)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--brand-red)]">
                   <ChevronRight size={15} />
                 </button>
               </div>

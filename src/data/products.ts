@@ -1,11 +1,10 @@
 import type { Product } from "./types";
-import oliveBread from "../assets/products/oliveBread.jpg";
-import cinammon from "../assets/products/cinammon.png";
-import crossiant from "../assets/products/crossiant.jpg";
-import sandwich from "../assets/products/sandwich.jpg";
-import fruitBread from "../assets/products/fruitBread.jpg";
-import doughnut from "../assets/products/doughnut.jpg";
-import semla from "../assets/products/semla.jpg";
+import oliveBread from "../assets/products/oliveBread.webp";
+import cinammon from "../assets/products/cinammon.webp";
+import crossiant from "../assets/products/crossiant.webp";
+import fruitBread from "../assets/products/fruitBread.webp";
+import doughnut from "../assets/products/doughnut.webp";
+import semla from "../assets/products/semla-optimized.webp";
 
 
 export const products: Product[] = [
@@ -59,16 +58,6 @@ export const products: Product[] = [
   },
   {
     id: 6,
-    name: "Smörgås",
-    description:
-      "En nygjord smörgås med färska råvaror och nybakat bröd. Perfekt som frukost, lunch eller ett lätt mellanmål.",
-    ingredients: ["Bröd", "Ost", "Skinka", "Grönsaker", "Smör"],
-    price: 35,
-    image: sandwich,
-    allergens: ["Gluten", "Mjölk"],
-  },
-  {
-    id: 7,
     name: "Olivbröd",
     description:
       "Ett smakrikt hantverksbröd bakat med gröna och svarta oliver. Brödet har en saftig kärna och en krispig skorpa.",
@@ -78,7 +67,7 @@ export const products: Product[] = [
     allergens: ["Gluten"],
   },
   {
-    id: 8,
+    id: 7,
     name: "Semla",
     description:
       "En klassisk svensk semla fylld med mandelmassa och rikligt med vispad grädde, toppad med ett lätt lager florsocker.",

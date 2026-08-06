@@ -1,7 +1,7 @@
 import type { SeasonalProduct } from "./types";
-import gingerBread from "../assets/products/gingerBread.jpg";
-import semla from "../assets/products/semla.jpg";
-import saffran from "../assets/products/saffran.jpg";
+import gingerBread from "../assets/products/gingerBread.webp";
+import semla from "../assets/products/semla-optimized.webp";
+import saffran from "../assets/products/saffran-optimized.webp";
 
 
 export const seasonProducts: SeasonalProduct[] = [

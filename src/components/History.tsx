@@ -1,4 +1,4 @@
-import historyImg from "../assets/bakery_history.jpg";
+import historyImg from "../assets/bakery_history-optimized.webp";
 
 export default function History() {
   return (
@@ -7,7 +7,7 @@ export default function History() {
       {/* Left */}
       <div className="flex flex-col gap-5 flex-1">
         <span className="self-start text-[11px] uppercase tracking-[0.08em] text-[var(--brand-red)] border border-[var(--brand-red)]/30 bg-[var(--brand-red)]/5 px-3 py-1 rounded-full">
-          Vår Historia
+          Vår historia
         </span>
 
         <h2 className="font-['Lora'] text-[32px] sm:text-[40px] font-bold text-[var(--brand-red)] leading-[1.2]">
@@ -23,7 +23,7 @@ export default function History() {
             "Bröd är vår stora passion och en stenugn känns mer genuint."
           </p>
           <cite className="text-[12px] font-semibold text-[var(--brand-red)] not-italic">
-            — Martin Persson and Elenor Fristedt
+            — Martin Persson och Elenor Fristedt
           </cite>
         </blockquote>
 
@@ -33,6 +33,7 @@ export default function History() {
       <img
         src={historyImg}
         alt="Nybakat bröd"
+        loading="lazy"
         className="w-full sm:w-[420px] h-[320px] sm:h-[440px] object-cover rounded-[24px] shrink-0"
       />
 
